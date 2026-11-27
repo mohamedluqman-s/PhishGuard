@@ -1,0 +1,106 @@
+{
+  "selected_model": "Logistic Regression",
+  "train_records": 14011,
+  "test_records": 3503,
+  "total_records": 17514,
+  "dataset": {
+    "dataset_source": "Existing Local Dataset",
+    "is_demo_fallback": false,
+    "initial_rows": 18650,
+    "cleaned_rows": 17514,
+    "duplicates_removed": 1117,
+    "phishing_count": 6537,
+    "safe_count": 10977,
+    "cleaned_path": "C:\\Users\\moham\\OneDrive\\Pictures\\Documents\\Phishing-Email-Detection\\dataset\\phishing_emails.csv"
+  },
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 0.9788752497858978,
+      "precision": 0.9645817633760362,
+      "recall": 0.9793420045906657,
+      "f1_score": 0.9719058466211086,
+      "confusion_matrix": [
+        [
+          2149,
+          47
+        ],
+        [
+          27,
+          1280
+        ]
+      ],
+      "classification_report": {
+        "Safe (0)": {
+          "precision": 0.9875919117647058,
+          "recall": 0.9785974499089253,
+          "f1-score": 0.9830741079597438,
+          "support": 2196.0
+        },
+        "Phishing (1)": {
+          "precision": 0.9645817633760362,
+          "recall": 0.9793420045906657,
+          "f1-score": 0.9719058466211086,
+          "support": 1307.0
+        },
+        "accuracy": 0.9788752497858978,
+        "macro avg": {
+          "precision": 0.9760868375703711,
+          "recall": 0.9789697272497955,
+          "f1-score": 0.9774899772904262,
+          "support": 3503.0
+        },
+        "weighted avg": {
+          "precision": 0.9790066237418709,
+          "recall": 0.9788752497858978,
+          "f1-score": 0.9789071317765875,
+          "support": 3503.0
+        }
+      },
+      "classification_report_text": "              precision    recall  f1-score   support\n\n    Safe (0)       0.99      0.98      0.98      2196\nPhishing (1)       0.96      0.98      0.97      1307\n\n    accuracy                           0.98      3503\n   macro avg       0.98      0.98      0.98      3503\nweighted avg       0.98      0.98      0.98      3503\n"
+    },
+    "Multinomial Naive Bayes": {
+      "accuracy": 0.9674564658863831,
+      "precision": 0.9656518345042935,
+      "recall": 0.946442234123948,
+      "f1_score": 0.9559505409582689,
+      "confusion_matrix": [
+        [
+          2152,
+          44
+        ],
+        [
+          70,
+          1237
+        ]
+      ],
+      "classification_report": {
+        "Safe (0)": {
+          "precision": 0.9684968496849685,
+          "recall": 0.9799635701275046,
+          "f1-score": 0.9741964689904934,
+          "support": 2196.0
+        },
+        "Phishing (1)": {
+          "precision": 0.9656518345042935,
+          "recall": 0.946442234123948,
+          "f1-score": 0.9559505409582689,
+          "support": 1307.0
+        },
+        "accuracy": 0.9674564658863831,
+        "macro avg": {
+          "precision": 0.9670743420946311,
+          "recall": 0.9632029021257262,
+          "f1-score": 0.9650735049743812,
+          "support": 3503.0
+        },
+        "weighted avg": {
+          "precision": 0.9674353495875828,
+          "recall": 0.9674564658863831,
+          "f1-score": 0.9673887533358781,
+          "support": 3503.0
+        }
+      },
+      "classification_report_text": "              precision    recall  f1-score   support\n\n    Safe (0)       0.97      0.98      0.97      2196\nPhishing (1)       0.97      0.95      0.96      1307\n\n    accuracy                           0.97      3503\n   macro avg       0.97      0.96      0.97      3503\nweighted avg       0.97      0.97      0.97      3503\n"
+    }
+  }
+}

@@ -83,7 +83,6 @@ python -m unittest tests\test_model.py -v
 ```powershell
 python -m streamlit run app.py --browser.gatherUsageStats false
 ```
-Then open **http://localhost:8501** in your browser.
 
 ## Model Evaluation Results
 

@@ -4,6 +4,17 @@
 
 ---
 
+## 🌐 Live Demo
+
+**Try PhishGuard online:**
+
+[Launch PHISHGUARD – Live Website](https://phishguard-mohamedluqman.streamlit.app/)
+
+## 💻 GitHub Repository
+
+[View Source Code on GitHub](https://github.com/mohamedluqman-s/PhishGuard)
+
+---
 ## Project Overview
 
 Phishing emails use urgency, deceptive links, and social engineering to steal credentials or trigger unauthorized actions. **PHISHGUARD** combines **TF-IDF `(1, 2)`-gram text vectorization** with **MinMax-scaled structural and heuristic features** (URL counts, shortened URL detection, suspicious keywords, urgency phrases, text length, and special character counts) to detect phishing attempts without relying on static keyword blocklists alone.
